@@ -2318,29 +2318,29 @@
           style="animation-delay:2.5s"/><circle class="smoke" cx="870.3" cy="79.0" r="4"
       fill="#888" opacity="0.6"
       style="animation-delay:2.00s"/></g>
-  <g class="col" data-week="51"><rect x="882.7" y="141" width="16.3" height="54"
-    fill="#39d353" rx="1"/><rect class="win" x="889.7" y="145.0"
+  <g class="col" data-week="51"><rect x="882.7" y="136" width="16.3" height="59"
+    fill="#39d353" rx="1"/><rect class="win" x="889.7" y="140.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:0.3s"/>
-    <rect class="win" x="894.7" y="145.0"
+    <rect class="win" x="894.7" y="140.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:0.6s"/>
-    <rect class="win" x="884.7" y="155.0"
+    <rect class="win" x="884.7" y="150.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:0.9s"/>
-    <rect class="win" x="889.7" y="155.0"
+    <rect class="win" x="889.7" y="150.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:1.2s"/>
-    <rect class="win" x="884.7" y="165.0"
+    <rect class="win" x="884.7" y="160.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:1.8s"/>
-    <rect class="win" x="894.7" y="165.0"
+    <rect class="win" x="894.7" y="160.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:2.4s"/>
-    <rect class="win" x="889.7" y="175.0"
+    <rect class="win" x="889.7" y="170.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:3.0s"/>
-    <rect class="win" x="894.7" y="175.0"
+    <rect class="win" x="894.7" y="170.0"
           width="2.5" height="2.5" fill="#f0fff4" rx="0.5"
           style="animation-delay:3.3s"/></g>
 
@@ -2416,7 +2416,7 @@
   <g>
     <rect x="782" y="8" width="110" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="788" y="22" font-family="monospace" font-size="10" fill="#c3d1d9">
-      🔥 1d streak
+      🔥 0d streak
     </text>
   </g>
 
